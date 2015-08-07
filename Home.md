@@ -1,3 +1,6 @@
-Welcome to the angular-node wiki!
-![Home Screen](https://drive.google.com/file/d/0B9AJgC_tL8cMWGZfVFJZRWtYaGs/view?usp=sharing)
+## Welcome to the angular-node
+
+![](http://i.imgsafe.org/606df3b.png)
+![](http://i.imgsafe.org/bebd3aa.png)
+![](http://i.imgsafe.org/bab6712.png)
 
